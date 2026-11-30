@@ -1,0 +1,41 @@
+model_key,brand,model
+1,BMW,3 Series
+2,BMW,5 Series
+3,BMW,X3
+4,BMW,X5
+5,Ford,Edge
+6,Ford,Escape
+7,Ford,Explorer
+8,Ford,Focus
+9,Honda,Accord
+10,Honda,CR-V
+11,Honda,Civic
+12,Honda,Pilot
+13,Hyundai,Elantra
+14,Hyundai,Kona
+15,Hyundai,Santa Fe
+16,Hyundai,Tucson
+17,Kia,Rio
+18,Kia,Seltos
+19,Kia,Sorento
+20,Kia,Sportage
+21,Lexus,ES
+22,Lexus,LX
+23,Lexus,NX
+24,Lexus,RX
+25,Mercedes,C-Class
+26,Mercedes,E-Class
+27,Mercedes,GLC
+28,Mercedes,GLE
+29,Nissan,Altima
+30,Nissan,Pathfinder
+31,Nissan,Rogue
+32,Nissan,Sentra
+33,Toyota,Camry
+34,Toyota,Corolla
+35,Toyota,Highlander
+36,Toyota,RAV4
+37,Volkswagen,Atlas
+38,Volkswagen,Jetta
+39,Volkswagen,Passat
+40,Volkswagen,Tiguan

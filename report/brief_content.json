@@ -1,0 +1,311 @@
+{
+ "pages": [
+  {
+   "kpis": [
+    {
+     "label": "Total revenue",
+     "value": "\u20a6334.95bn",
+     "sub": "2019 to 2024",
+     "icon": "money",
+     "alert": false
+    },
+    {
+     "label": "Vehicles sold",
+     "value": "12,925",
+     "sub": "in 1,000 transactions",
+     "icon": "car",
+     "alert": false
+    },
+    {
+     "label": "Average selling price",
+     "value": "\u20a625.9m",
+     "sub": "per vehicle",
+     "icon": "tag",
+     "alert": false
+    },
+    {
+     "label": "Revenue in 2024",
+     "value": "\u20a655.2bn",
+     "sub": "down 4.0% on 2023",
+     "icon": "down",
+     "alert": true
+    },
+    {
+     "label": "Electric and hybrid",
+     "value": "54%",
+     "sub": "of 2024 revenue",
+     "icon": "bolt",
+     "alert": false
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Revenue by year",
+     "title": "Fewer cars drove the 2023 decline. A lower average price drove most of the 2024 decline.",
+     "sub": "Revenue by year with change on the year before. The line is the electric and hybrid share of revenue.",
+     "img": "01_revenue_trend.png",
+     "story": "In 2023, vehicles sold fell 7.1% and revenue fell 3.2%. In 2024, volumes fell just 1.1%, while the average selling price fell from \u20a626.9m to \u20a626.1m. Revenue declined 4.0%.",
+     "alert": true,
+     "table": false,
+     "aspect": 0.375
+    },
+    {
+     "kicker": "Fuel mix",
+     "title": "Electric and hybrid vehicles accounted for 54% of 2024 revenue",
+     "sub": "Share of revenue by fuel type, 2019 to 2024",
+     "img": "02_fuel_donut.png",
+     "story": "Across the full six years, the four fuel types each contributed roughly a quarter of revenue. The annual mix shifted over time, with electric and hybrid together accounting for more than half of revenue every year since 2021.",
+     "alert": false,
+     "table": false,
+     "aspect": 0.7395833333333334
+    },
+    {
+     "kicker": "Revenue by month",
+     "title": "The second half accounted for 56% of revenue",
+     "sub": "Revenue by month of the year, six years combined (\u20a6bn)",
+     "img": "03_month_of_year.png",
+     "story": "Across the six years combined, Q4 generated 29.1% of revenue and Q1 generated 18.6%. November was the highest-revenue month and February the lowest.",
+     "alert": false,
+     "table": false,
+     "aspect": 0.7395833333333334
+    },
+    {
+     "kicker": "Brand performance",
+     "title": "Hyundai led on units sold. Nissan led on average selling price.",
+     "sub": "Vehicles sold by brand, with average selling price",
+     "img": "04_brand.png",
+     "story": "Hyundai sold 1,454 vehicles at an average of \u20a624.7m. Nissan sold 1,139 at an average of \u20a629.7m and ranked fifth on revenue. All ten brands contributed between 8.4% and 11.1% of recorded revenue.",
+     "alert": false,
+     "table": false,
+     "aspect": 0.6481481481481481
+    },
+    {
+     "kicker": "City performance",
+     "title": "Port Harcourt led revenue and had the highest electric share",
+     "sub": "Revenue by city, with the electric share inside each bar",
+     "img": "05_city.png",
+     "story": "Port Harcourt generated \u20a671.8bn, with electric vehicles accounting for 31.1% of its revenue. In Kano, hybrid vehicles accounted for 30.8% of city revenue. These differences give stock planners a starting point for reviewing the mix by city.",
+     "alert": false,
+     "table": false,
+     "aspect": 0.7395833333333334
+    }
+   ],
+   "layout": "hero",
+   "where": "Vehicle sales in five Nigerian cities, 2019 to 2024",
+   "title": "Revenue fell for two years, and the reason changed.",
+   "lede": "Across the five cities, the dataset recorded 12,925 vehicles sold for \u20a6334.95bn between 2019 and 2024. Revenue peaked at \u20a659.4bn in 2022 and fell to \u20a655.2bn in 2024, 7.1% below the peak. Lower sales volume drove the 2023 decline. In 2024, the bigger factor was a lower average selling price. Over the same period, electric and hybrid vehicles grew from 47.3% of revenue in 2019 to 54.2% in 2024."
+  },
+  {
+   "kpis": [
+    {
+     "label": "Top model",
+     "value": "Hyundai Santa Fe",
+     "sub": "\u20a614.03bn from 485 vehicles",
+     "icon": "star",
+     "alert": false
+    },
+    {
+     "label": "Leading dealer",
+     "value": "SpeedHub",
+     "sub": "\u20a673.1bn at \u20a627.4m a vehicle",
+     "icon": "store",
+     "alert": false
+    },
+    {
+     "label": "Deals of 21 to 25 vehicles",
+     "value": "37% of revenue",
+     "sub": "from 20% of transactions",
+     "icon": "fleet",
+     "alert": false
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Top models",
+     "title": "Santa Fe led revenue, while Sentra earned the most per vehicle among the top ten",
+     "sub": "Models ranked by revenue, 2019 to 2024",
+     "img": null,
+     "story": "The Hyundai Santa Fe generated \u20a614.03bn from 485 vehicles. The Nissan Sentra ranked second at \u20a612.24bn from 386 vehicles, with the highest average selling price in the top ten at \u20a631.7m. Together, the ten leading models accounted for 32.6% of revenue.",
+     "alert": false,
+     "table": true
+    },
+    {
+     "kicker": "Dealer performance",
+     "title": "SpeedHub led overall, and dealer results varied by city",
+     "sub": "Revenue by dealer and city, 2019 to 2024 (\u20a6bn). Each dealer's lowest city is outlined.",
+     "img": "06_dealer_city.png",
+     "story": "SpeedHub generated \u20a673.1bn and recorded the highest average selling price among dealers at \u20a627.4m. DriveX generated \u20a617.7bn in Ibadan and \u20a69.1bn in Abuja. MegaMotors generated \u20a617.5bn in Port Harcourt and \u20a69.2bn in Ibadan.",
+     "alert": true,
+     "table": false,
+     "aspect": 0.5
+    },
+    {
+     "kicker": "Deal size",
+     "title": "Deals of 21 to 25 vehicles generated 37% of revenue",
+     "sub": "Share of transactions and share of revenue, by vehicles per transaction",
+     "img": "07_deal_size.png",
+     "story": "These deals accounted for 20.3% of transactions and 36.8% of revenue. At the other end, deals of one to five vehicles accounted for 21.5% of transactions and 4.9% of revenue.",
+     "alert": false,
+     "table": false,
+     "aspect": 0.5
+    },
+    {
+     "kicker": "Returning customers",
+     "title": "Returning customers' share of revenue fell six percentage points in 2024",
+     "sub": "Returning customers' share of revenue, by year",
+     "img": "08_returning.png",
+     "story": "Returning customers accounted for 47.9% of revenue over the six years. Their share reached 52.9% in 2023 before falling to 46.9% in 2024. Compare their deal count, average deal size and revenue to see what drove the change.",
+     "alert": true,
+     "table": false,
+     "aspect": 0.5
+    }
+   ],
+   "layout": "quad",
+   "where": "Vehicle sales in five Nigerian cities, 2019 to 2024",
+   "title": "Deals of 16 or more vehicles generated nearly two-thirds of revenue.",
+   "lede": "Transactions involving 16 or more vehicles accounted for 41% of deals and 65% of revenue. The Hyundai Santa Fe was the top model by revenue, and SpeedHub led the dealers overall. Dealer performance varied by city, while the revenue share from returning customers fell from 52.9% in 2023 to 46.9% in 2024.",
+   "top10": [
+    [
+     "1",
+     "Hyundai",
+     "Santa Fe",
+     "485",
+     "\u20a614.03bn",
+     "\u20a628.9m"
+    ],
+    [
+     "2",
+     "Nissan",
+     "Sentra",
+     "386",
+     "\u20a612.24bn",
+     "\u20a631.7m"
+    ],
+    [
+     "3",
+     "Volkswagen",
+     "Passat",
+     "392",
+     "\u20a611.67bn",
+     "\u20a629.8m"
+    ],
+    [
+     "4",
+     "Kia",
+     "Sorento",
+     "440",
+     "\u20a611.20bn",
+     "\u20a625.5m"
+    ],
+    [
+     "5",
+     "Honda",
+     "Accord",
+     "423",
+     "\u20a610.86bn",
+     "\u20a625.7m"
+    ],
+    [
+     "6",
+     "Lexus",
+     "RX",
+     "394",
+     "\u20a610.35bn",
+     "\u20a626.3m"
+    ],
+    [
+     "7",
+     "Kia",
+     "Rio",
+     "366",
+     "\u20a69.91bn",
+     "\u20a627.1m"
+    ],
+    [
+     "8",
+     "Mercedes",
+     "GLC",
+     "394",
+     "\u20a69.68bn",
+     "\u20a624.6m"
+    ],
+    [
+     "9",
+     "BMW",
+     "5 Series",
+     "345",
+     "\u20a69.63bn",
+     "\u20a627.9m"
+    ],
+    [
+     "10",
+     "Honda",
+     "CR-V",
+     "364",
+     "\u20a69.55bn",
+     "\u20a626.2m"
+    ]
+   ]
+  },
+  {
+   "kpis": [],
+   "cards": [],
+   "layout": "findings",
+   "where": "Vehicle sales in five Nigerian cities, 2019 to 2024",
+   "title": "Explain the revenue decline and protect large-deal revenue.",
+   "lede": "",
+   "pairs": [
+    {
+     "finding": "Revenue grew 13.1% in 2022, then declined in both following years.",
+     "action": "Break down the 2022 increase by model, dealer, city and deal size. For 2024, check how much of the drop in average selling price came from the mix of vehicles sold. Where pricing records are available, check how much came from price changes or discounts on comparable vehicles.",
+     "alert": true
+    },
+    {
+     "finding": "Deals of 16 or more vehicles generated 65% of revenue.",
+     "action": "Review the pipeline for large deals. Where customer-level records are available, assign account owners and track upcoming orders and repeat purchases.",
+     "alert": false
+    },
+    {
+     "finding": "Returning customers contributed a smaller share of revenue in 2024.",
+     "action": "Check whether returning customers made fewer purchases, bought fewer vehicles per deal or spent less per vehicle.",
+     "alert": true
+    },
+    {
+     "finding": "Dealer revenue varied substantially by city.",
+     "action": "Start with DriveX in Abuja and MegaMotors in Ibadan. Compare volumes, average selling prices and deal sizes with each dealer's stronger city to identify what explains the gap.",
+     "alert": true
+    },
+    {
+     "finding": "Q4 brought in 29.1% of revenue, and the fuel mix varied by city.",
+     "action": "Use the historical pattern to plan stock and cash requirements. Check recent unit sales, inventory turnover and margins before changing the electric allocation in Port Harcourt or the hybrid allocation in Kano.",
+     "alert": false
+    }
+   ],
+   "how": [
+    "I modelled 1,000 vehicle sales transactions in DuckDB using a star schema with model, vehicle specification, city, dealer and date dimensions.",
+    "I built 12 SQL views and eight data-quality checks, then used Python to recalculate 100 reported figures from the source file. All 100 matched the SQL results.",
+    "I exported the model for Power BI with DAX measures and a report theme."
+   ],
+   "note": [
+    "This case study uses a practice dataset. In 356 transactions, the recorded model year was later than the sale date. All 40 models appeared under more than one body type.",
+    "I retained the records for revenue and volume analysis, where the totals reconciled, and excluded body type from the findings."
+   ]
+  }
+ ],
+ "model_aspect": 0.5698924731182796,
+ "icons": {
+  "money": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\"/><path d=\"M6 9.5v5M18 9.5v5\"/>",
+  "car": "<path d=\"M5 16V12l2-5h10l2 5v4\"/><path d=\"M3.5 16h17v2.5h-17z\"/><circle cx=\"7.5\" cy=\"18.5\" r=\"1.6\"/><circle cx=\"16.5\" cy=\"18.5\" r=\"1.6\"/><path d=\"M5 12h14\"/>",
+  "tag": "<path d=\"M3 12V4h8l10 10-8 8z\"/><circle cx=\"7.5\" cy=\"8.5\" r=\"1.4\"/>",
+  "down": "<path d=\"M3 6l6 6 4-4 8 8\"/><path d=\"M15 16h6v-6\"/>",
+  "bolt": "<path d=\"M13 2L5 13.5h6L10 22l8-11.5h-6z\"/>",
+  "star": "<path d=\"M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z\"/>",
+  "store": "<path d=\"M4 10v10h16V10\"/><path d=\"M3 10l2-6h14l2 6z\"/><path d=\"M10 20v-5h4v5\"/>",
+  "fleet": "<rect x=\"2.5\" y=\"11\" width=\"9\" height=\"6\" rx=\"1.5\"/><rect x=\"12.5\" y=\"11\" width=\"9\" height=\"6\" rx=\"1.5\"/><rect x=\"7.5\" y=\"4\" width=\"9\" height=\"6\" rx=\"1.5\"/>"
+ },
+ "footers": [
+  "Practice dataset. Source: 1,000 vehicle sales transactions, January 2019 to December 2024. Every figure is reconciled between SQL and the raw file. \u20a6bn is billion naira; \u20a6m is million naira.",
+  "A transaction is one sale record and can include up to 25 vehicles. Models are ranked by revenue.",
+  "Practice dataset. Findings by body type are left out because of the source quirks described in the data note."
+ ]
+}

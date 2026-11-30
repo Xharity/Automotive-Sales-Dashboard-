@@ -1,0 +1,15 @@
+{
+  "name": "Automotive indigo",
+  "dataColors": ["#3F4CB0", "#17237C", "#3EA2FF", "#BCC2FA", "#C86F47", "#DDE1FB"],
+  "background": "#FFFFFF",
+  "foreground": "#11141F",
+  "tableAccent": "#3F4CB0",
+  "good": "#17237C",
+  "bad": "#C86F47",
+  "neutral": "#BCC2FA",
+  "textClasses": {
+    "title": { "fontFace": "Aptos Display", "fontSize": 15, "color": "#11141F" },
+    "label": { "fontFace": "Aptos", "fontSize": 11, "color": "#11141F" },
+    "callout": { "fontFace": "Aptos Display", "fontSize": 28, "color": "#11141F" }
+  }
+}

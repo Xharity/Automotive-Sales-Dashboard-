@@ -1,0 +1,41 @@
+-- Automotive Sales Analytics: DAX measures
+-- Model: fact_sale with dim_date, dim_model, dim_vehicle_spec, dim_region, dim_dealer (one-to-many, single direction)
+
+Revenue = SUM ( fact_sale[revenue] )
+
+Cars Sold = SUM ( fact_sale[units] )
+
+Transactions = COUNTROWS ( fact_sale )
+
+Average Price = DIVIDE ( [Revenue], [Cars Sold] )
+
+Revenue LY = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[full_date] ) )
+
+Revenue YoY % = DIVIDE ( [Revenue] - [Revenue LY], [Revenue LY] )
+
+Cars Sold YoY % =
+VAR ly = CALCULATE ( [Cars Sold], SAMEPERIODLASTYEAR ( dim_date[full_date] ) )
+RETURN DIVIDE ( [Cars Sold] - ly, ly )
+
+Electric and Hybrid Share =
+DIVIDE ( CALCULATE ( [Revenue], dim_vehicle_spec[is_electrified] = TRUE () ), [Revenue] )
+
+Electric Share =
+DIVIDE ( CALCULATE ( [Revenue], dim_vehicle_spec[fuel_type] = "Electric" ), [Revenue] )
+
+Share of Revenue = DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALLSELECTED () ) )
+
+Returning Customer Share =
+DIVIDE ( CALCULATE ( [Revenue], fact_sale[customer_type] = "Returning" ), [Revenue] )
+
+Model Revenue Rank =
+RANKX ( ALL ( dim_model[brand], dim_model[model] ), [Revenue], , DESC, Dense )
+
+-- Calculated column on fact_sale (used as an axis)
+fact_sale[Deal Size] =
+SWITCH ( TRUE (),
+    fact_sale[units] <= 5, "1 to 5 cars",
+    fact_sale[units] <= 10, "6 to 10 cars",
+    fact_sale[units] <= 15, "11 to 15 cars",
+    fact_sale[units] <= 20, "16 to 20 cars",
+    "21 to 25 cars" )
