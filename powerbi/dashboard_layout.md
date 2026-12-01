@@ -1,6 +1,6 @@
 # Power BI dashboard layout
 
-Canvas 1280 × 720, theme `theme_automotive.json`. Light blue-grey page, white boxes. Each box: title with the finding, a one-line description, the visual, then the insight in a shaded strip below it. Copper marks problems only.
+Canvas 1280 × 720, theme `theme_automotive.json`. Light blue grey page, white boxes. Each box: title with the finding, a one line description, the visual, then the insight in a shaded strip below it. Copper marks problems only.
 
 ## Page 1: Sales performance
 
